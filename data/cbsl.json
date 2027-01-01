@@ -64,7 +64,8 @@
     }
   ],
   "updated_at": "2026-10-05T22:13:32+05:30",
-  "stale": false,
+  "stale": true,
   "unreviewed_directions": [],
-  "directions_checked_at": "2026-11-18T17:35:42+05:30"
+  "directions_checked_at": "2026-11-18T17:35:42+05:30",
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/wei/WEI_20270101_e.pdf"
 }
